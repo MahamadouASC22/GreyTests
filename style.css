@@ -315,3 +315,15 @@ details p { padding: 0 0 22px; margin: 0; }
   .btn { width: 100%; text-align: center; }
   .switch { grid-template-columns: 1fr; }
 }
+
+/* Link to the Service Agreement above the paid calendars */
+.terms-line { margin: 16px 0 0; font-size: 15px; color: var(--muted); }
+
+/* Service Agreement page */
+.terms { padding: 56px 0 72px; }
+.terms .brand { margin-bottom: 40px; }
+.terms h1 { font-size: clamp(30px, 5vw, 42px); margin-bottom: 8px; }
+.terms .updated { color: var(--muted); font-size: 15px; margin: 0 0 32px; }
+.terms ol { padding-left: 1.3em; }
+.terms li { margin: 0 0 14px; }
+.terms .back { margin-top: 40px; }
